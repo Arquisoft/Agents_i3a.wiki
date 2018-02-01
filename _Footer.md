@@ -1,1 +1,1 @@
-©️ 2018 - University of Oviedo.
+©️ 2018 - University of Oviedo. See [LICENSE](https://github.com/Arquisoft/Agents_i3a/blob/master/LICENSE) for more information.
