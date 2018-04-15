@@ -32,7 +32,7 @@ Auth endpoint helps to register an agent in the system.
 
 **GET**
 
-`{"service-name":"incident-manager","service-description":"This service allows to create incidences"}`
+`{"service-name":"agents_service","service-description":""}`
 
 ## `/register`
 This endpoint helps to register an agent in the system.
